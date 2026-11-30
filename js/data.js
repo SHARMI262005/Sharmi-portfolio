@@ -6,8 +6,8 @@ export const PROFILE = {
   linkedin: "https://www.linkedin.com/in/sharmii-l",
   linkedinLabel: "linkedin.com/in/sharmii-l",
   // Optional: set your GitHub profile URL to display it automatically in Contact (e.g. "https://github.com/your-username")
-  github: "",
-  githubLabel: "",
+  github: "https://github.com/SHARMI262005",
+  githubLabel: "github.com/SHARMI262005",
   // Optional: set a Web3Forms access key or Formspree endpoint URL to submit #contactForm directly without opening a mail app
   formEndpoint: ""
 };
