@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Sharmila L — Junior DevOps Engineer</title>
+  <meta name="description" content="Portfolio of Sharmila L — Junior DevOps Engineer with 5 months of experience deploying production applications on AWS EKS (Fargate), CI/CD &amp; DevSecOps pipelines, Prometheus/Grafana monitoring, and DeployAI (Claude + MCP)."/>
+  <meta property="og:title" content="Sharmila L — Junior DevOps Engineer"/>
+  <meta property="og:description" content="Interactive 3D exhibition portfolio showcasing AWS EKS, Kubernetes, DevSecOps CI/CD pipelines, monitoring suites, and DeployAI (Claude + MCP)."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:image" content="assets/images/covers/01-deployai.jpg"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Sharmila L — Junior DevOps Engineer"/>
+  <meta name="twitter:description" content="Junior DevOps Engineer — AWS EKS, Docker, Kubernetes, Jenkins, Argo CD, Terraform, Prometheus &amp; Grafana."/>
+  <meta name="twitter:image" content="assets/images/covers/01-deployai.jpg"/>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FFF9EC'/%3E%3Crect x='4' y='4' width='56' height='56' fill='none' stroke='%233A3550' stroke-width='3'/%3E%3Ctext x='50%25' y='53%25' text-anchor='middle' dominant-baseline='central' font-family='system-ui,-apple-system,sans-serif' font-weight='700' font-size='34' fill='%233A3550'%3ES%3C/text%3E%3C/svg%3E"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" id="lg">Sharmila</a>
+    <a class="l" id="n1">Index</a>
+    <a class="l" id="n2">Work</a>
+    <a class="l" id="n3">Experience</a>
+    <a class="l" id="n5">About</a>
+    <a class="l" id="n4">Contact</a>
+    <span class="r">SHARMILOGANATHAN26@GMAIL.COM</span>
+  </header>
+
+  <canvas id="gl"></canvas>
+
+  <div class="gui" id="gui">
+    <div class="arrows">
+      <button id="pv" aria-label="Previous project">←</button>
+      <button id="nx" aria-label="Next project">→</button>
+    </div>
+    <div class="hint">
+      <span class="m"><span id="h1">Scroll or drag to walk round</span></span>
+      <span class="m"><span id="h2">Click a project to look closer</span></span>
+    </div>
+    <div class="jump-bar" id="jumpBar" aria-label="Jump to project"></div>
+    <div class="tog">
+      <button class="a" id="tg">GALLERY</button>
+      <button id="tl">LIST</button>
+    </div>
+    <div class="cap">
+      <span class="m"><p class="kick">JUNIOR DEVOPS ENGINEER · AWS · KUBERNETES · CI/CD</p></span>
+      <span class="m"><h1>SHARMILA</h1></span>
+      <a class="go" id="go"><span class="m"><span>ENTER THE WORK →</span></span></a>
+    </div>
+  </div>
+
+  <section class="pg" id="list">
+    <div class="wrap">
+      <div class="pg-head">
+        <h2>Selected Work — All Projects</h2>
+        <div class="list-controls">
+          <input class="search-input" id="projSearch" type="search" placeholder="Search tools / keyword ( / )" aria-label="Search projects by tool or keyword"/>
+          <div class="filter-bar" id="filterBar" role="tablist" aria-label="Filter projects">
+            <button class="a" data-cat="all">All (6)</button>
+            <button data-cat="cloud">Cloud &amp; CI/CD</button>
+            <button data-cat="k8s">Kubernetes</button>
+            <button data-cat="ai">AI &amp; Automation</button>
+          </div>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="pg" id="exp">
+    <div class="wrap">
+      <div class="pg-head">
+        <h2>Experience &amp; Education</h2>
+        <span class="mono" style="font-size:11px;letter-spacing:.1em;color:var(--ink60)">5 MONTHS HANDS-ON DEVOPS · CREDENTIALS · CERTIFICATIONS</span>
+      </div>
+      <div class="exp-grid">
+        <div class="tl">
+          <div>
+            <small>SEP 2026 — OCT 2026 · FULL-TIME</small>
+            <h3>Junior DevOps Engineer</h3>
+            <em>Bizentrix · Hosur</em>
+            <ul>
+              <li>Deployed production applications on AWS EKS using Docker, Kubernetes, Helm, ALB, and IAM.</li>
+              <li>Monitored servers and applications in production using Prometheus and Grafana.</li>
+              <li>Built AI automation: an outbound calling agent and an n8n workflow that auto-posts to social media.</li>
+            </ul>
+          </div>
+          <div>
+            <small>JUN 2026 — AUG 2026 · INTERNSHIP</small>
+            <h3>DevOps Engineer Intern</h3>
+            <em>Bizentrix · Hosur</em>
+            <ul>
+              <li>Set up Prometheus and Grafana to monitor servers and applications across production environments.</li>
+              <li>Built the TeamTalk, CRM, School Connect site, and a Hospital Management System website.</li>
+              <li>Worked with Docker, Kubernetes, and Helm to containerize and deploy client applications.</li>
+            </ul>
+          </div>
+          <div>
+            <small>3 YEARS EXPERIENCE</small>
+            <h3>Network Marketing Associate</h3>
+            <em>Leadership, Communication &amp; Sales</em>
+            <ul>
+              <li>Developed strong communication, leadership, team management, and client sales skills across 3 years of active fieldwork.</li>
+              <li>Earned ₹90,000 through consistent performance and team coordination.</li>
+            </ul>
+          </div>
+          <div>
+            <small>JAN 2026 — JUL 2026 · COURSE / TRAINING</small>
+            <h3>Python with DevOps Course</h3>
+            <em>PySpiders BTM, Bengaluru</em>
+            <ul>
+              <li>Hands-on training in AWS, Docker, Jenkins, Kubernetes, Git, Linux, and CI/CD pipeline automation for cloud-based application deployment.</li>
+            </ul>
+          </div>
+          <div>
+            <small>JUL 2025 · WORKSHOP</small>
+            <h3>Cloud Security &amp; Risk Management</h3>
+            <em>Thiran Digital (Hub) Academy · ISRDF, Krishnagiri</em>
+            <ul>
+              <li>Integrated Cloud Security covering IAM, Data Protection, Threat Detection, ISMS, Risk Assessment, BCP &amp; DRP.</li>
+            </ul>
+          </div>
+          <div>
+            <small>2022 — 2026 · EDUCATION</small>
+            <h3>Bachelor of Technology (B.Tech) — Information Technology</h3>
+            <em>P.S.V College of Engineering and Technology · Anna University · CGPA: 8.6 / 10.0</em>
+          </div>
+        </div>
+
+        <aside class="exp-side">
+          <div class="summary-box">
+            <h3 class="side-title">Profile Snapshot</h3>
+            <p>DevOps Engineer with 5 months of hands-on experience (3 months internship + 2 months full-time) deploying production apps on AWS EKS (Fargate), building CI/CD &amp; DevSecOps pipelines, and creating DeployAI with Claude &amp; MCP.</p>
+            <div>
+              <span class="chip">AWS EKS</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Helm</span><span class="chip">Jenkins</span><span class="chip">Argo CD</span><span class="chip">Prometheus</span><span class="chip">Grafana</span>
+            </div>
+            <div class="btn-row">
+              <a class="btn" href="assets/resume/Sharmila_L_Resume_DevOps.pdf" target="_blank" rel="noopener">PREVIEW RESUME (PDF) →</a>
+              <a class="btn-ghost" href="assets/resume/Sharmila_L_Resume_DevOps.pdf" download="Sharmila_L_Resume_DevOps.pdf">DOWNLOAD PDF ↓</a>
+            </div>
+          </div>
+          <h3 class="side-title">Certifications &amp; Achievements</h3>
+          <div class="certs-grid" id="certsGrid"></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="pg" id="about">
+    <div class="wrap">
+      <div class="pg-head">
+        <h2>About — Sharmila L</h2>
+        <span class="mono" style="font-size:11px;letter-spacing:.1em;color:var(--ink60)">BIO · TECHNICAL SKILLS · RESUME</span>
+      </div>
+      <div class="det">
+        <div class="det-sticky">
+          <img class="portrait" src="assets/images/profile.jpg?v=2" alt="Sharmila L"/>
+          <div class="plate-note">SHARMILA L · JUNIOR DEVOPS ENGINEER</div>
+          <div class="side-facts">
+            <div><small>Experience</small><span>5 Months (Bizentrix)</span></div>
+            <div><small>Education</small><span>B.Tech IT (8.6 CGPA)</span></div>
+            <div><small>Location</small><span>Hosur / Bengaluru</span></div>
+            <div><small>Availability</small><span>Freelance &amp; DevOps / Cloud Roles</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="mono" style="font-size:11px;letter-spacing:.12em;color:var(--ink60)">JUNIOR DEVOPS ENGINEER · PROFILE</div>
+          <h2 style="margin:10px 0 6px">Sharmila L</h2>
+          <div class="det-role">P.S.V College of Engineering and Technology · B.Tech IT (2022 – 2026)</div>
+          <p>I am a <strong>Junior DevOps Engineer</strong> with <strong>5 months of hands-on experience</strong> (3 months internship and 2 months full-time at Bizentrix, Hosur) deploying production applications on <strong>AWS EKS (Fargate)</strong>, setting up Prometheus and Grafana monitoring, and building CI/CD and DevSecOps pipelines.</p>
+          <p>I built <strong>DeployAI</strong>, an AI-driven deployment platform powered by <strong>Claude and Model Context Protocol (MCP)</strong>, and am skilled in Docker, Kubernetes, Helm, Jenkins, Argo CD, Terraform, Ansible, Nginx, Certbot, Linux, and Python.</p>
+          <p>Along with my technical background, I completed <strong>B.Tech in Information Technology</strong> with a CGPA of <strong>8.6 / 10.0</strong> and have <strong>3 years of experience in Network Marketing</strong>, where I developed strong communication, leadership, team management, and sales skills while earning <strong>₹90,000</strong>.</p>
+
+          <div class="stats-row">
+            <div><b>5 MO</b><small>DevOps Exp</small></div>
+            <div><b>8.6</b><small>CGPA</small></div>
+            <div><b>06</b><small>Projects</small></div>
+            <div><b>2026</b><small>B.Tech IT</small></div>
+          </div>
+
+          <div class="skill-group">
+            <small>AWS</small>
+            <div>
+              <span class="chip">EC2</span><span class="chip">EKS</span><span class="chip">ECR</span><span class="chip">S3</span><span class="chip">IAM</span><span class="chip">VPC</span><span class="chip">ALB</span><span class="chip">AMI</span><span class="chip">Auto Scaling</span><span class="chip">CloudWatch</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <small>Containers, Orchestration &amp; CI/CD</small>
+            <div>
+              <span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Helm</span><span class="chip">Jenkins Pipeline</span><span class="chip">Argo CD</span><span class="chip">SonarQube</span><span class="chip">Trivy</span><span class="chip">Nexus</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <small>DevOps &amp; Tools</small>
+            <div>
+              <span class="chip">Linux</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Terraform</span><span class="chip">Ansible</span><span class="chip">Nginx</span><span class="chip">Gunicorn</span><span class="chip">Daphne</span><span class="chip">Certbot</span><span class="chip">systemd</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <small>Monitoring, Database &amp; Languages</small>
+            <div>
+              <span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">pgAdmin</span><span class="chip">DBeaver</span><span class="chip">Python</span><span class="chip">Shell Script</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <small>Soft Skills</small>
+            <div>
+              <span class="chip">Problem Solving</span><span class="chip">Communication</span><span class="chip">Teamwork</span><span class="chip">Team Leadership</span>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <a class="btn" href="assets/resume/Sharmila_L_Resume_DevOps.pdf" target="_blank" rel="noopener">PREVIEW RESUME (PDF) →</a>
+            <a class="btn-ghost" href="assets/resume/Sharmila_L_Resume_DevOps.pdf" download="Sharmila_L_Resume_DevOps.pdf">DOWNLOAD PDF ↓</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pg" id="con">
+    <div class="wrap">
+      <div class="pg-head">
+        <h2>Contact</h2>
+        <span class="mono" style="font-size:11px;letter-spacing:.1em;color:var(--ink60)">AVAILABLE FOR FREELANCE PROJECTS &amp; DEVOPS ROLES</span>
+      </div>
+      <div class="con-grid">
+        <div>
+          <p class="serif" style="font-size:20px;line-height:1.55;margin-top:0">
+            Available for freelance Cloud, DevOps &amp; AI automation projects as well as DevOps / Cloud Engineer roles focused on scalable deployments. Reach out directly —
+            <a href="mailto:sharmiloganathan26@gmail.com" style="border-bottom:1px solid">sharmiloganathan26@gmail.com</a>
+          </p>
+          <div class="con-list" id="conList"></div>
+          <div class="btn-row">
+            <a class="btn" href="assets/resume/Sharmila_L_Resume_DevOps.pdf" target="_blank" rel="noopener">PREVIEW RESUME (PDF) →</a>
+            <a class="btn-ghost" href="assets/resume/Sharmila_L_Resume_DevOps.pdf" download="Sharmila_L_Resume_DevOps.pdf">DOWNLOAD PDF ↓</a>
+          </div>
+        </div>
+
+        <form class="con-form" id="contactForm">
+          <h3 class="side-title">Direct Message</h3>
+          <div class="field">
+            <label for="cName">Your Name</label>
+            <input id="cName" type="text" placeholder="Client / Hiring Manager" required/>
+          </div>
+          <div class="field">
+            <label for="cEmail">Your Email</label>
+            <input id="cEmail" type="email" placeholder="you@company.com" required/>
+          </div>
+          <div class="field">
+            <label for="cSubject">Subject</label>
+            <input id="cSubject" type="text" placeholder="Freelance Project / DevOps Opportunity" required/>
+          </div>
+          <div class="field">
+            <label for="cMessage">Message</label>
+            <textarea id="cMessage" placeholder="Share project or role details, or a quick note..." required></textarea>
+          </div>
+          <div class="btn-row">
+            <button class="btn" id="sendMsgBtn" type="submit">COMPOSE EMAIL →</button>
+            <button class="btn-ghost" id="copyMsgBtn" type="button">Copy Message</button>
+          </div>
+          <div class="form-note" id="formNote">Opens your mail app addressed to sharmiloganathan26@gmail.com, or copy the draft directly.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="pg" id="page">
+    <button class="x" id="cl" aria-label="Close project detail">✕</button>
+    <div class="wrap">
+      <div class="det" id="det"></div>
+      <div id="projShotsContainer"></div>
+      <div class="proj-nav" id="projNav"></div>
+    </div>
+  </section>
+
+  <div class="viewer" id="viewer" role="dialog" aria-modal="true">
+    <button class="x" id="vClose" aria-label="Close image viewer">✕</button>
+    <img id="viewerImg" src="" alt=""/>
+    <div class="viewer-bar">
+      <button id="vPrev" aria-label="Previous plate">←</button>
+      <span class="viewer-cap" id="viewerCap"></span>
+      <span class="viewer-count" id="viewerCount"></span>
+      <button id="vNext" aria-label="Next plate">→</button>
+    </div>
+  </div>
+
+  <div id="veil"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
