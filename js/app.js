@@ -320,6 +320,17 @@ $("jumpBar").onclick = (e) => {
   if (b) jumpToProject(+b.dataset.idx);
 };
 
+function setHints(focused) {
+  const sm = small.matches;
+  if (focused) {
+    $("h1").textContent = sm ? "Tap the painting to open it" : "Click the painting to open it";
+    $("h2").textContent = sm ? "Tap outside to step back" : "Esc or click away to step back";
+  } else {
+    $("h1").textContent = sm ? "Swipe or drag to walk round" : "Scroll or drag to walk round";
+    $("h2").textContent = sm ? "Tap a project to look closer" : "Click a project to look closer";
+  }
+}
+
 function focusOn(m) {
   foc = m.userData;
   const a = foc.a + T2 * Math.round((S.th - foc.a) / T2);
@@ -327,12 +338,11 @@ function focusOn(m) {
   const o = foc.out;
   glide(
     o
-      ? { th: a, r: R - (sm ? 5.2 : 4.26), yaw: PI / 2, y: PY - (sm ? 1.05 : 0.52), pitch: 0 }
-      : { th: a, r: RIN + (sm ? 5.2 : 4.26), yaw: -PI / 2, y: PY - (sm ? 1.05 : 0.52), pitch: 0 }
+      ? { th: a, r: R - (sm ? 5.6 : 4.26), yaw: PI / 2, y: PY - (sm ? 0.72 : 0.52), pitch: 0 }
+      : { th: a, r: RIN + (sm ? 5.6 : 4.26), yaw: -PI / 2, y: PY - (sm ? 0.72 : 0.52), pitch: 0 }
   );
   syncJumpBar(foc.i);
-  $("h1").textContent = "Click the painting to open it";
-  $("h2").textContent = "Esc or click away to step back";
+  setHints(true);
 }
 
 function back() {
@@ -341,18 +351,23 @@ function back() {
   syncJumpBar(null);
   tgt = S.th + D;
   glide({ th: tgt, ...WALK() });
-  $("h1").textContent = "Scroll or drag to walk round";
-  $("h2").textContent = "Click a project to look closer";
+  setHints(false);
 }
 
+setHints(false);
+
 function resize() {
-  rd.setSize(innerWidth, innerHeight);
-  cam.aspect = innerWidth / innerHeight;
-  cam.fov = innerWidth >= innerHeight ? 56 : 70;
+  const w = innerWidth;
+  const h = window.visualViewport ? Math.round(window.visualViewport.height) : innerHeight;
+  rd.setSize(w, h);
+  cam.aspect = w / h;
+  cam.fov = w >= h ? 56 : 70;
   cam.updateProjectionMatrix();
+  setHints(!!foc);
 }
 
 addEventListener("resize", resize);
+if (window.visualViewport) window.visualViewport.addEventListener("resize", resize);
 resize();
 
 // ===== input =====
@@ -362,7 +377,8 @@ const pt = new THREE.Vector2();
 let dn = null;
 
 const pick = (e) => {
-  pt.set((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+  const rect = el.getBoundingClientRect();
+  pt.set(((e.clientX - rect.left) / rect.width) * 2 - 1, -((e.clientY - rect.top) / rect.height) * 2 + 1);
   ray.setFromCamera(pt, cam);
   const h = ray.intersectObjects(picks)[0];
   return h && h.object;
@@ -466,6 +482,25 @@ $("vNext").onclick = () => stepViewer(1);
 $("viewer").addEventListener("click", (e) => {
   if (e.target === $("viewer")) closeViewer();
 });
+
+let viewerTouchX = null;
+$("viewer").addEventListener(
+  "touchstart",
+  (e) => {
+    if (e.touches.length === 1) viewerTouchX = e.touches[0].clientX;
+  },
+  { passive: true }
+);
+$("viewer").addEventListener(
+  "touchend",
+  (e) => {
+    if (viewerTouchX === null || e.changedTouches.length !== 1) return;
+    const dx = e.changedTouches[0].clientX - viewerTouchX;
+    viewerTouchX = null;
+    if (Math.abs(dx) > 45 && viewerItems.length > 1) stepViewer(dx < 0 ? 1 : -1);
+  },
+  { passive: true }
+);
 
 // ===== panels =====
 const nav = document.querySelector(".nav");
