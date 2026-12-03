@@ -172,7 +172,7 @@ export const PROJECTS = [
       "PromQL + Grafana + BDMS"
     ],
     s: ["AWS EKS", "Fargate", "ALB", "eksctl", "Helm", "IAM", "Nginx", "Gunicorn", "Daphne", "Prometheus", "Grafana", "GitHub"],
-    repo: "",
+    repo: "https://github.com/SHARMI262005/CRM",
     live: "",
     d: [
       "As a Junior DevOps Engineer and Intern at Bizentrix (5 months across internship and full-time), containerized and deployed production web platforms — including TeamTalk, CRM, School Connect, Hospital Management System (HMS), BrainBoost, CodeCrest, and Bizentrix_LMS — on AWS EKS (Fargate) using Docker, Kubernetes, eksctl, Helm, IAM roles, and Application Load Balancers.",
