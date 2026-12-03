@@ -1,6 +1,6 @@
 export const PROFILE = {
   name: "Sharmila L",
-  role: "Junior DevOps Engineer",
+  role: "Cloud & DevOps Engineer",
   email: "sharmiloganathan26@gmail.com",
   phone: "9080130072",
   linkedin: "https://www.linkedin.com/in/sharmii-l",
@@ -30,7 +30,7 @@ export const PROJECTS = [
       "AWS EC2 Live"
     ],
     s: ["Python", "Streamlit", "Claude AI", "MCP", "AWS EC2", "Nginx", "Certbot", "systemd", "Docker", "Kubernetes", "PostgreSQL", "SSH", "Git"],
-    repo: "",
+    repo: "https://github.com/SHARMI262005/dev-agent",
     live: "",
     d: [
       "Built an AI-driven autonomous deployment platform that takes a Git repository and a server IP and deploys the application behind an Nginx reverse proxy on AWS EC2, complete with live log streaming and a remote terminal over SSH.",
@@ -64,7 +64,7 @@ export const PROJECTS = [
       "Prometheus + Grafana"
     ],
     s: ["Docker", "Kubernetes", "Jenkins", "Argo CD", "SonarQube", "Trivy", "Prometheus", "Grafana", "AWS EKS"],
-    repo: "",
+    repo: "https://github.com/SHARMI262005/DevSecOps-Project",
     live: "",
     d: [
       "Built a complete End-to-End DevSecOps pipeline for a Netflix clone application. The workflow starts when developers push code to GitHub, triggering a Jenkins CI pipeline that performs application build, SonarQube static code analysis, and Trivy vulnerability scanning to ensure code quality and container security.",
@@ -135,7 +135,7 @@ export const PROJECTS = [
       "Helm + Grafana"
     ],
     s: ["AWS EC2", "AWS ECR", "Docker", "Kubernetes", "Minikube", "Jenkins", "Helm", "Terraform", "Prometheus", "Grafana"],
-    repo: "",
+    repo: "https://github.com/SHARMI262005/Boutique_App",
     live: "",
     d: [
       "Deployed a cloud-native e-commerce application (Online Boutique) consisting of 11 microservices written in Go, Python, and Node.js. Handled the complete DevOps lifecycle — from AWS EC2 infrastructure setup to Jenkins CI/CD automation and Prometheus + Grafana observability.",
